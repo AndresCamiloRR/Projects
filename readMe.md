@@ -1,4 +1,10 @@
 # 🚀 Personal Projects  
 
 This repository collects my personal projects focused on **ETL (Extract, Transform, Load)**, **Machine Learning (ML)**, and **Deep Learning (DL)**.  
-The goal is to document my learning process, explore different tools and libraries, and build practical solutions that cover the entire data workflow: from ingestion and processing to modeling and deployment.
+
+The main goals are to:  
+- Document my learning journey  
+- Explore different tools and libraries  
+- Build practical solutions that cover the full data workflow: from ingestion and processing to modeling and deployment  
+
+Throughout these projects, I experiment with technologies such as **Apache Airflow**, **Apache Spark**, **PyTorch**, and others.  
